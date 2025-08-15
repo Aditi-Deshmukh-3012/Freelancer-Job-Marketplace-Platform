@@ -101,7 +101,7 @@ Feature Scope: The current features may be basic and could be expanded with real
 - Mobile Application: Develop a native mobile app for both iOS and Android to increase accessibility.
 
 ## Contributors
-1. Onkar Patil
+1. Rahul Prajapati
 2. Dhanvantari Pawar
 3. Revati Ranade
 4. Rutuja Uplenchwar
